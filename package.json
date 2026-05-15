@@ -1,0 +1,27 @@
+{
+  "name": "rhinosnow",
+  "version": "1.0.0",
+  "description": "Detect browser extensions like ad blockers and Dark Reader",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "@tsconfig/node22": "^22.0.5"
+  }
+}
